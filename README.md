@@ -6,6 +6,7 @@
 To develop a Student Online Exam Registration System that allows students to register for examinations easily through an online platform.
 
 # SRS (Procedure):
+```
 1.Identify the requirements of the system.
 2.Design a simple and user-friendly interface.
 3.Create a student login and registration page.
@@ -16,7 +17,7 @@ To develop a Student Online Exam Registration System that allows students to reg
 8.Allow students to submit their exam registration form.
 9.Admin can view and manage student registrations.
 10.Test the system to ensure proper working.
-
+```
 # DIAGRAMS:
 # USECASE DIAGRAM:
 
